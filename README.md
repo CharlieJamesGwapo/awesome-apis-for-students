@@ -165,6 +165,7 @@ System.out.println(res.body());
 - 🔑 **[Polygon.io](https://polygon.io/)** — Stock market data. Free tier: 5 API calls/min.
 - 🔑 **[Alpha Vantage](https://www.alphavantage.co/)** — Stocks, forex, crypto. 25 requests/day free.
 - 🔑 **[Finnhub](https://finnhub.io/)** — Stocks and economic data. 60 calls/minute free.
+- 🆓 **[Receipt Edit Sales Tax API](https://receiptedit.com/api/sales-tax)** — Free US state sales-tax rate API, no signup or API key. Statewide rates only, not address-level.
 
 ### News
 
